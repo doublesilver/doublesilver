@@ -1,0 +1,198 @@
+{
+  "_provisional": false,
+  "_note": "커밋 집계(stats·commits_daily)는 2026-10-23, 성과 문구와 timeline(timeline_asof)은 2026-12-28 기준. 문구·수치는 README.md 와 일치해야 한다.",
+  "name_en": "Eunseok Lee",
+  "name_ko": "이은석",
+  "role_en": "Technical PM · Development Planning Lead @ INGSTORY",
+  "role_ko": "아이엔지스토리 개발기획 총괄(PM)",
+  "tagline": "From field problems to AI agents in production",
+  "chips": [
+    "AI Agents",
+    "Field Deployment",
+    "Verification",
+    "Legacy Migration"
+  ],
+  "since": "2026-06-22",
+  "asof": "2026-10-23",
+  "stats": [
+    {
+      "key": "days",
+      "value": "124",
+      "label": "Days Counted",
+      "sub": "2026.06.22 → 10.23"
+    },
+    {
+      "key": "repos",
+      "value": "72",
+      "label": "Repositories",
+      "sub": "사내 저장소 72개"
+    },
+    {
+      "key": "commits",
+      "value": "12,439",
+      "label": "Commits",
+      "sub": "AI 에이전트 작업 단위 포함"
+    },
+    {
+      "key": "active",
+      "value": "98",
+      "label": "Active Days",
+      "sub": "124일 중"
+    },
+    {
+      "key": "domains",
+      "value": "8",
+      "label": "Domains Owned",
+      "sub": "플랫폼 · 기기 · CX · 인프라 …"
+    },
+    {
+      "key": "reports",
+      "value": "46",
+      "label": "Daily Reports",
+      "sub": "세션 로그 × git 교차검증"
+    }
+  ],
+  "domains": [
+    {
+      "key": "cx",
+      "icon": "chat",
+      "title": "CX 자동화",
+      "subtitle": "고객에게 답하는 상담 AI · 자체 상담 플랫폼 · 조사 봇",
+      "commits": 879,
+      "metric": "100건당 상담원 수정 8.6 → 5.0"
+    },
+    {
+      "key": "fleet",
+      "icon": "devices",
+      "title": "매장 기기 배포와 운영",
+      "subtitle": "전국 매장 PC·키오스크 — 단계 배포 · 자동 되돌림",
+      "commits": 273,
+      "metric": "스레드 누수 규명 · 단계 배포"
+    },
+    {
+      "key": "pickko",
+      "icon": "store",
+      "title": "픽코파트너스 플랫폼",
+      "subtitle": "유·무인 매장 통합관리 — 관리자 · 회원앱 · 키오스크 · 결제",
+      "commits": 3427,
+      "metric": "운영 DB 평균 부하 −87%"
+    },
+    {
+      "key": "infra-security",
+      "icon": "shield",
+      "title": "인프라 · 비용 · 운영",
+      "subtitle": "AWS 비용 최적화 · 감시 · 배포 전 검사",
+      "commits": 0,
+      "metric": "AWS 월 비용 약 −23%(정가)"
+    },
+    {
+      "key": "hair99",
+      "icon": "scissors",
+      "title": "헤어99",
+      "subtitle": "레거시 PHP 전면 재구축 · AWS·PostgreSQL 이전",
+      "commits": 656,
+      "metric": "쓰기 중단 약 4분 20초"
+    },
+    {
+      "key": "partners",
+      "icon": "dumbbell",
+      "title": "업종별 SaaS",
+      "subtitle": "헬스 · 웰니스 · 좌석형 시설 — CRM · 키오스크 · 회원앱",
+      "commits": 1272,
+      "metric": "iOS · Android 앱 출시"
+    },
+    {
+      "key": "internal-platform",
+      "icon": "network",
+      "title": "사내 협업 플랫폼",
+      "subtitle": "사내 메신저 — 대화 이관 · 데스크톱 · 모바일 · 웹",
+      "commits": 1118,
+      "metric": "2026년 11월 전사 전환"
+    },
+    {
+      "key": "knowledge-ops",
+      "icon": "brain",
+      "title": "AI 작업 체계 & 지식베이스",
+      "subtitle": "멀티 에이전트 · 사내 MCP 서버 · 발견→조치 원장",
+      "commits": 4599,
+      "metric": "구현과 검증을 분리"
+    }
+  ],
+  "timeline_asof": "2026-12-28",
+  "timeline": [
+    {
+      "date": "2026-06-22",
+      "title": "재입사",
+      "sub": "첫날 기기 현황판 배포"
+    },
+    {
+      "date": "2026-07",
+      "title": "헤어99 재구축 착수",
+      "sub": "PHP 4,276개 파일 분석"
+    },
+    {
+      "date": "2026-08",
+      "title": "양대 스토어 출시",
+      "sub": "헬스장 회원앱 iOS · Android"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "상담 플랫폼 운영",
+      "sub": "수용 기준 확정 한 달 뒤"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "운영 DB 부하 −87%",
+      "sub": "대조하며 한 대씩 적용"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "헤어99 AWS 이전",
+      "sub": "쓰기 중단 약 4분 20초"
+    },
+    {
+      "date": "2026-11",
+      "title": "운영 PHP 서버 종료",
+      "sub": "쓰이는 화면을 옮긴 뒤"
+    },
+    {
+      "date": "2026-12",
+      "title": "상담 AI 에이전트",
+      "sub": "상담원 수정 8.6 → 5.0건"
+    }
+  ],
+  "terminal": [
+    {
+      "kind": "cmd",
+      "text": "claude \"재입사 후 작업 전부 전수조사해서 프로필 갱신해줘\""
+    },
+    {
+      "kind": "info",
+      "text": "⏺ Workflow · 32 parallel collectors → synthesize → critic → verify"
+    },
+    {
+      "kind": "ok",
+      "text": "✓ 퇴근보고 46일 · 항목 830개 · 도메인 도시에 12개"
+    },
+    {
+      "kind": "ok",
+      "text": "✓ 회사 커밋 12,439건 · 저장소 72개 · 활동일 98/124"
+    },
+    {
+      "kind": "info",
+      "text": "⏺ Shipped → github.com/doublesilver"
+    }
+  ],
+  "domain_short": {
+    "pickko": "픽코파트너스",
+    "knowledge-ops": "지식베이스·AI",
+    "partners": "업종별 SaaS",
+    "internal-platform": "사내 협업",
+    "cx": "CX",
+    "hair99": "헤어99",
+    "fleet": "매장 기기",
+    "zaksim": "작심",
+    "web-sites": "브랜드 웹",
+    "other-company": "사내 도구"
+  }
+}
